@@ -1,3 +1,4 @@
+
 public class PasienUmum extends DataPasien {
 
     private String metodePembayaran;

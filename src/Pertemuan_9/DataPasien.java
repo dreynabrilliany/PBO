@@ -1,6 +1,6 @@
+
 public class DataPasien {
 
-    // Atribut private
     private String nama;
     private int umur;
     private int nomorAntrian;
