@@ -97,10 +97,10 @@ public class ManajemenRumahSakit9 {
         PasienBPJS pasienBPJS = null;
 
         if (pilihanBayar == 1) {
-            pasienUmum = new PasienUmum();
+            pasienUmum = new PasienUmum("Cash");
             pasien = pasienUmum;
         } else {
-            pasienBPJS = new PasienBPJS();
+            pasienBPJS = new PasienBPJS("BPJS");
             pasien = pasienBPJS;
         }
 

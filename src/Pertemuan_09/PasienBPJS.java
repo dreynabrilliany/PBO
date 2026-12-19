@@ -1,5 +1,5 @@
 
-public class PasienBPJS extends DataPasien {
+public class PasienBPJS {
 
     private String metodePembayaran;
 
