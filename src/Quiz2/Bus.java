@@ -1,4 +1,4 @@
-package BiayaParkirKendaraan;
+package Quiz2;
 public class Bus extends Kendaraan {
 
     // Constructor dengan tarif bus Rp10.000 per jam

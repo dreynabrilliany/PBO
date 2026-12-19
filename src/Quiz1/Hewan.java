@@ -1,4 +1,4 @@
-package ProgramSuaraHewan;
+package Quiz1;
 public class Hewan {
 
     // Method suara pada superclass

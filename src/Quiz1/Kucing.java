@@ -1,4 +1,4 @@
-package ProgramSuaraHewan;
+package Quiz1;
 public class Kucing extends Hewan {
 
     // Mengubah method suara dari superclass

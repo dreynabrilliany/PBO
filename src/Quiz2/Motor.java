@@ -1,4 +1,4 @@
-package BiayaParkirKendaraan;
+package Quiz2;
 public class Motor extends Kendaraan {
 
     // Constructor dengan tarif motor Rp2.000 per jam

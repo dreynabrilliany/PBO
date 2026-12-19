@@ -1,4 +1,4 @@
-package BiayaParkirKendaraan;
+package Quiz2;
 public class Kendaraan {
 
     // Menyimpan nama dan tarif kendaraan

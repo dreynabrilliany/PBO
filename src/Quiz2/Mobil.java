@@ -1,4 +1,4 @@
-package BiayaParkirKendaraan;
+package Quiz2;
 public class Mobil extends Kendaraan {
 
     // Constructor dengan tarif mobil Rp5.000 per jam
